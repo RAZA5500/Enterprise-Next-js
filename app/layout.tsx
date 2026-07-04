@@ -5,8 +5,11 @@ import Image from 'next/image';
 import Navbar from '../components/Navbar';
 
 export const metadata: Metadata = {
-  title: 'Al Hadi Enterprises - Premium Pants Wholesale & Supply',
-  description: 'Al Hadi Enterprises is a leading B2B supplier and wholesaler of high-quality pants, trousers, and denims.',
+  title: 'Al Hadi Enterprises - Premium Denim Fabrics & Raw Materials',
+  description: 'Al Hadi Enterprises specializes in premium denim fabrics, fresh & stock lots, sourced from Pakistan’s top mills. Quality. Consistency. Trusted Supply.',
+  icons: {
+    icon: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({
